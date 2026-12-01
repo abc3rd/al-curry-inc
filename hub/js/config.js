@@ -5,9 +5,9 @@
 window.SITE = {
   name: 'Al Curry Inc.',
   baseUrl: 'https://alcurryinc.com',
-  hubUrl: 'https://claude.ai/artifact/DQX1VrTrn8ZJuEhGvnzNQw',
-  carportsUrl: 'https://claude.ai/artifact/UhqMiXmiWoihd3ZCgqHFBn',
-  shedsUrl: 'https://claude.ai/artifact/QshBoRQTmmMRZLVGBKpfUR',
+  hubUrl: '/hub/',
+  carportsUrl: '/carports/',
+  shedsUrl: '/Sheds/',
   phone: '863-517-6300',
   /* Company email for quote requests. Leave empty until the alcurryinc.com address is set up;
      while empty, no email shows anywhere and the designer asks people to call Julie instead. */
